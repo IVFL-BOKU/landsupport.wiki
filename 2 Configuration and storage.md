@@ -6,7 +6,7 @@
 
 ### Main directories
 
-* `rawDir` stores data following Sentinel 2 grid and acquisition dates. It includes Sentinel 2 L2A data (acquired during the [download](download.md) step) as well as masks and indicators computed during *mask* and *indicator* steps.
+* `rawDir` stores data following Sentinel 2 grid and acquisition dates. It includes Sentinel 2 L2A data (acquired during the [download](4.2-download.R) step) as well as masks and indicators computed during *mask* and *indicator* steps.
 * `periodsDir` stores data on the Sentinel 2 grid aggregated to broader time periods (e.g. monthly and yearly aggregates). These data come from *aggregate*, *which*, *composite* and *cropmask* steps.
 * `tilesDir` stores data reprojected and retiled to the target grid - results of the *tile* step.
 
