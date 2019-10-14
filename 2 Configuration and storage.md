@@ -1,4 +1,36 @@
+## Command line arguments
+
+The most frequently changing runtime parameters are passed to processing scripts as command line arguments.
+
+First four of them are taken by all the scritps:
+
+* `configFilepath` a path to the configuration file which stores a detailed processing parameters (see below).
+* `regionName` the name of the processing chain. See the [init.R](4.1-init.R) script documentation for details.
+* `dateFrom` the beginning of the processing period.
+* `dateTo` the ending of the processing period.
+
+Some scripts take additional command line parameters. They are described in particular scripts documentation.
+
 ## Configuration files
+
+Advanced processing parameters are stored in configuration files.
+
+Parameters stored in configuration files belong two categories:
+
+* Parameters used by more then one script:
+    * `nCores` controls number of parallel processes - see [parallelization](5-Parallelization).
+    * `chunksPerCore` controls progress logging - see [progress tracking](3-Logging-and-progress-tracking).
+    * `cubeRpath` location of this package on disk.
+    * `gridFile` location of the target grid file.
+      The target grid file can be in any format supported by the `sf::read_sf` R function.
+      Every feature in this file must have an unique `TILE` property value.
+    * `tmpDir`, `rawDir`, `periodsDir`, `tilesDir` - data directories location (see below).
+    * `cacheTmpl` location and file name template for the source raster data index file - see the [init.R](4.1-init.R) script documentation.
+    * `bands` vector of Sentinel 2 L2A band names to be used in processing.
+    * `cloudCov` see the [init.R](4.1-init.R) script documentation.
+* Parameters valid for particular script.
+  Such parameter names are prefixed with the script name, e.g. a `whichBands` parameters affects the `which.R` script.
+  These parameters are described in particular scripts documentation.
 
 ## Directory structure
 
