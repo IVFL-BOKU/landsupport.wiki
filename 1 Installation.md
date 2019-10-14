@@ -1,9 +1,9 @@
-## Installation
+# Installation
 
 * Clone this repo.
 * Assure you have proper runtime environment - see below.
 
-### Windows
+## Windows
 
 * Install Python 2 or 3 (installers are available at https://www.python.org/downloads/windows/)
 * Install Numpy - run `python -m pip install numpy` or `python3 -m pip install numpy` in the console (depending on your Python version)
@@ -16,7 +16,7 @@
     devtools::install_github('IVFL-BOKU/sentinel2')
     devtools::install_github('IVFL-BOKU/landsupport')
     ```
-### Linux
+## Linux
 
 * Make sure you have Python with numpy and gdal bindings installed.
     * In Ubuntu/Debian run `sudo apt install -y python3 python3-numpy python3-gdal`
@@ -34,7 +34,7 @@
     devtools::install_github('IVFL-BOKU/landsupport')
     ```
 
-### Docker
+## Docker
 
 * Build a Docker image with `cd {thisRepositoryDirectory} && docker build -t cubeR docker`
 * Run the a Docker container `docker run -ti cubeR`.
