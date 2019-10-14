@@ -28,4 +28,5 @@ See other pages in the menu on the right.
     Rscript scripts/aggregate.R myConfig.R myRegionOfInterest 2018-05-01 2018-05-31 '1 year'
     Rscript scripts/tile.R      myConfig.R myRegionOfInterest 2018-05-01 2018-05-31
     ```
+* Look at the data generated in the `rawDir`, `periodsDir` and `tilesDir`.
 
