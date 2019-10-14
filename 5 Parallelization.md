@@ -1,5 +1,3 @@
-### Parallelization
-
 All processing steps can be run in parallel. The number of parallel tasks is controlled by the `nCores` configuration parameter.
 
 While processing in parallel you must assure **enough memory is available.**
