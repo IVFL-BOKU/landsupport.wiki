@@ -1,6 +1,6 @@
 The data flow is as follows:
 
-![](data-flow.svg)
+![](https://github.com/IVFL-BOKU/landsupport/wiki/data-flow.svg)
 
 Each step is implemented by a corresponding script in the `script` directory:
 
