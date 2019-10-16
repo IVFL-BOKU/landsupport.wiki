@@ -1,4 +1,8 @@
-All processing steps can be run in parallel. The number of parallel tasks is controlled by the `nCores` configuration parameter.
+All processing steps can be run in parallel.
+
+The number of parallel tasks is controlled by the `nCores` configuration parameter.
+
+For large workflows total processing time should scale almost lineary with the number of parallel processes (at least until reaching storage performance limits).
 
 ## Memory considerations
 

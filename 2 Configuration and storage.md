@@ -44,12 +44,14 @@ Within each directory data are organized according to the tiling grid with every
 
 ### File names
 
-Data are stored as raster files (JPEG2000 for Sentinel L2A data, TIFF for data computed by the package) using a `{date/period}_{tile}.tif` naming scheme. The `{date/period}` is:
+Data are stored as raster files (JPEG2000 for Sentinel L2A data, TIFF for data computed by the package) using a `{date/period}_{band}_{tile}.tif` naming scheme. The `{date/period}` is:
 
 * either an acquisition date in the `YYYY-MM-DD` format 
 * or a period in the `{date}{length}` format, e.g.
   `2018y1` - 1 year period for year 2018
   `2017-04m1` - monthly period for April 2017
+
+Sample file names: `2018-04-12_SCL_33UXP.tif`, `2018-04m1_NDVI_33UXP.tif`, `2018y1_NDVIq05_33UXP.tif`.
 
 ### Suplementary directories
 
