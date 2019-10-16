@@ -10,9 +10,8 @@ See other pages in the menu on the right.
 * Follow [installation instructions](1-Installation).
 * Clone this repository (https://github.com/IVFL-BOKU/landsupport.git).
   (all paths below are relative to the repository location on your computer)
-* (optional) Make a copy of `scripts/config/configEodc.R` and adjust it to your needs.
+* (optional) Make a copy of `scripts/config/configGiuliano.R` and fill in the configuration properties with the `ADJUST` value.
     * If you don't understand configuration properties consult the documentation.
-    * If you want to test how the package works as quickly and seamlessly as possible use `scripts/config/configGiuliano.R` instead (it includes workflow for computing NDVI only but it's enough to test all the scripts) and adjust common script parameters only - `nCores`, `cubeRpath`, `gridFile`, `cacheTmpl` (only directory), `tmpDir`, `rawDir`, `periodsDir` and `tilesDir` (see [configuration](2-Configuration-and-storage) for details).
 * Create source data index for a given config, region of interest and time period by running `scripts/init.R` from a command line, e.g. 
   (`apiLogin` and `apiPassword` are your https://s2.boku.eodc.eu/ service credentials)
     ```
