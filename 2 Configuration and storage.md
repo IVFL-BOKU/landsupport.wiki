@@ -32,6 +32,8 @@ Parameters stored in configuration files belong two categories:
   Such parameter names are prefixed with the script name, e.g. a `whichBands` parameters affects the `which.R` script.
   These parameters are described in particular scripts documentation.
 
+The configuration file must provide all the parameters required by a script you are running but there is nothing wrong about keeping settings for many scripts in one configuration file (e.g. keep one configuration file per particular data workflow).
+
 ## Directory structure
 
 ### Main directories
