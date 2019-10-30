@@ -19,4 +19,5 @@ Different processing steps may have diffent memory requirements but they can alw
 
 * **Leave some memory for the operating system I/O cache.** Computations performed by this package are very I/O intensive and for an effective I/O the operating system must be able to allocate an I/O cache in the memory. While choosing the right `{step}BlockSize` and `GDAL_CACHEMAX` values please make sure there will be a gigabyte or two of memory left per parallel process which the operating system can use for the I/O cache.
 * Only actual computations are parallelized. Every processing step includes also an initialization phase where a set of required input and output data is computed and it is checked if all input data are available. This phase in run as a single process. While compering to the actual computations it takes neglectable amounts of time it can be still up to dozen of minutes for huge processing tasks (it depends mostly on the storage performance).
+    * Most of the initialization time is spent on checking the input files existence. Tests revealed parallelizing this check doesn't provide any speed-up.
 
