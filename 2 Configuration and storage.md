@@ -39,8 +39,9 @@ The configuration file must provide all the parameters required by a script you 
 ### Main directories
 
 * `rawDir` stores data following Sentinel 2 grid and acquisition dates. It includes Sentinel 2 L2A data (acquired during the [download](4.2-download.R) step) as well as masks and indicators computed during *mask* and *indicator* steps.
-* `periodsDir` stores data on the Sentinel 2 grid aggregated to broader time periods (e.g. monthly and yearly aggregates). These data come from *aggregate*, *which*, *composite* and *cropmask* steps.
-* `tilesDir` stores data reprojected and retiled to the target grid - results of the *tile* step.
+* `periodsDir` stores data on the Sentinel 2 grid aggregated to broader time periods (e.g. monthly and yearly aggregates). These data come from [aggregate](4.7-aggregate.R), [which](4.5-which.R), [composite](4.6-composite.R) and [wintersummer](4.8-wintersummer.R) steps.
+* `tilesDir` stores data reprojected and retiled to the target grid - results of the [tile](4.9-tile.R) step.
+* `modelsDir` stores computed models data - results of the [wintersummer](4.8-wintersummer.R) step.
 
 Within each directory data are organized according to the tiling grid with every tile having corresponding cubdirectory.
 
